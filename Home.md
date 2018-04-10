@@ -30,3 +30,5 @@ https://creately.com/blog/examples/gap-analysis-templates-creately/
 https://github.com/NorthwoodsSoftware/GoJS
 
 http://diagramo.com/
+
+7:JointJS 
